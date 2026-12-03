@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-02T11:44:33.740Z",
+  "updatedAt": "2026-12-03T15:48:38.761Z",
   "products": {
     "https://www.carrefour.com.ar/alimento-humedo-para-gato-whiskas-85-g-carne-475819/p": {
       "name": "Alimento húmedo para gato Whiskas 85 g carne",
       "url": "https://www.carrefour.com.ar/alimento-humedo-para-gato-whiskas-85-g-carne-475819/p",
-      "price": 1519,
-      "listPrice": 1519,
+      "price": 1500,
+      "listPrice": 1500,
       "promotion": null,
       "promoUnitPrice": null,
       "promoBuy": null,
       "promoPay": null,
-      "checkedAt": "2026-12-02T11:44:31.335Z",
+      "checkedAt": "2026-12-03T15:48:36.598Z",
       "status": "ok"
     },
     "https://www.carrefour.com.ar/fernet-branca-botella-750-cc/p": {
@@ -22,7 +22,7 @@
       "promoUnitPrice": null,
       "promoBuy": null,
       "promoPay": null,
-      "checkedAt": "2026-12-02T11:44:31.498Z",
+      "checkedAt": "2026-12-03T15:48:36.909Z",
       "status": "ok"
     },
     "https://www.carrefour.com.ar/vino-tinto-malbec-piatelli-reserva-cafayate-750-ml-761549/p": {
@@ -34,7 +34,7 @@
       "promoUnitPrice": null,
       "promoBuy": null,
       "promoPay": null,
-      "checkedAt": "2026-12-02T11:44:32.102Z",
+      "checkedAt": "2026-12-03T15:48:37.400Z",
       "status": "ok"
     },
     "https://www.carrefour.com.ar/cerveza-roja-torobayo-kunstmann-473-ml-659864/p": {
@@ -46,7 +46,7 @@
       "promoUnitPrice": null,
       "promoBuy": null,
       "promoPay": null,
-      "checkedAt": "2026-12-02T11:44:32.562Z",
+      "checkedAt": "2026-12-03T15:48:37.909Z",
       "status": "ok"
     },
     "https://www.carrefour.com.ar/leche-la-serenisima-ultra-parc-descremada-multivit-1-sachet-1-lt-663213/p": {
@@ -58,19 +58,19 @@
       "promoUnitPrice": null,
       "promoBuy": null,
       "promoPay": null,
-      "checkedAt": "2026-12-02T11:44:33.194Z",
+      "checkedAt": "2026-12-03T15:48:38.395Z",
       "status": "ok"
     },
     "https://www.carrefour.com.ar/leche-ultra-descremada-la-serenisima-protein-sachet-1-lt-783660/p": {
       "name": "Leche La Serenísima Protein Sachet 1 LT",
       "url": "https://www.carrefour.com.ar/leche-ultra-descremada-la-serenisima-protein-sachet-1-lt-783660/p",
-      "price": 2475,
+      "price": 2103.75,
       "listPrice": 2475,
       "promotion": null,
       "promoUnitPrice": null,
       "promoBuy": null,
       "promoPay": null,
-      "checkedAt": "2026-12-02T11:44:33.722Z",
+      "checkedAt": "2026-12-03T15:48:38.743Z",
       "status": "ok"
     }
   }
